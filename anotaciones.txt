@@ -1,0 +1,8 @@
+INSTALAR FAST API PARA BACKEND
+pip install fastapi uvicorn
+
+GUARDAR DEPENDENCIAS
+pip freeze > requirements.txt
+
+EJECUTAR BACKEND CON FASTAPI
+uvicorn app.main:app --reload

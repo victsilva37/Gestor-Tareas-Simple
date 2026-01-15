@@ -1,0 +1,27 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+    .modal {
+        background: #fff;
+        padding: 1rem;
+        width: 320px;
+        border-radius: 6px;
+    }
+
+    .modal input,
+    .modal textarea {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    .actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 0.5rem;
+    }
